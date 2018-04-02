@@ -1,1 +1,1 @@
-https://github.com/PolinaRus/My_Projects/blob/master/ML_1.png
+![ML](https://github.com/PolinaRus/My_Projects/blob/master/ML_1.png)
