@@ -1,3 +1,5 @@
+![LR](https://github.com/PolinaRus/My_Projects/blob/master/Linear%20Regression.png)
+
 ![RF](https://github.com/PolinaRus/My_Projects/blob/master/Random%20Forest.png)
 
 ![LR](https://github.com/PolinaRus/My_Projects/blob/master/Logistic%20Regression.png)
